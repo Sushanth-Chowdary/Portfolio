@@ -4,502 +4,433 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sushanth Chowdary | Engineer &amp; Developer</title>
-    <meta name="description" content="Portfolio of Sushanth Chowdary Pulivarthi — Electrical Engineering @ IIT Tirupati. Hardware, Robotics, Full-Stack Web, and AI/ML.">
+    <meta name="description" content="Portfolio of Pulivarthi Sushanth Chowdary — Electrical Engineering at IIT Tirupati. Hardware, Robotics, Full-Stack Web, and AI/ML.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <!-- ═══════════════════════ SCROLL PROGRESS ═══════════════════════ -->
-    <div id="scroll-progress"></div>
-
-    <!-- ═══════════════════════ FLOATING ORBS ═══════════════════════ -->
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
-
-    <!-- ═══════════════════════ CURSOR GLOW ═══════════════════════ -->
-    <div id="cursor-glow"></div>
-
-    <!-- ═══════════════════════ NAVIGATION ═══════════════════════ -->
-    <nav id="navbar">
-        <a href="#" class="nav-logo">SC<span class="accent">.</span></a>
-        <div class="nav-links">
-            <a href="#about" class="nav-link">About</a>
-            <a href="#experience" class="nav-link">Experience</a>
-            <a href="#projects" class="nav-link">Projects</a>
-            <a href="#skills" class="nav-link">Skills</a>
-            <a href="#achievements" class="nav-link">Awards</a>
-            <a href="#contact" class="nav-link">Contact</a>
-        </div>
-        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+    <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+    <header class="navbar" id="navbar">
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
             <span></span><span></span><span></span>
         </button>
-    </nav>
 
-    <!-- ═══════════════════════ MOBILE MENU ═══════════════════════ -->
-    <div class="mobile-menu" id="mobileMenu">
-        <a href="#about" class="mobile-link">About</a>
-        <a href="#experience" class="mobile-link">Experience</a>
-        <a href="#projects" class="mobile-link">Projects</a>
-        <a href="#skills" class="mobile-link">Skills</a>
-        <a href="#achievements" class="mobile-link">Awards</a>
-        <a href="#contact" class="mobile-link">Contact</a>
+        <nav class="nav-links">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#awards" class="nav-link">Awards</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-logo-wrap">
+            <a href="#home" class="nav-logo" aria-label="Sushanth Chowdary">SC</a>
+        </div>
+
+        <div class="nav-actions">
+            <a href="https://github.com/Sushanth-Chowdary" target="_blank" class="social-icon" aria-label="GitHub" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/sushanth-chowdary/" target="_blank" class="social-icon linkedin" aria-label="LinkedIn" title="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="mailto:pulivarthisushanthchowdary@gmail.com" class="social-icon mail" aria-label="Email" title="Email">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+            </a>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- ═══════════════════════ MOBILE MODAL MENU ═══════════════════════ -->
+    <div class="mobile-modal" id="mobileModal">
+        <nav class="mobile-nav-links">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#experience" class="mobile-link">Experience</a>
+            <a href="#awards" class="mobile-link">Awards</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </nav>
+        <div class="mobile-socials">
+            <a href="https://github.com/Sushanth-Chowdary" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/sushanth-chowdary/" target="_blank">LinkedIn</a>
+            <a href="mailto:pulivarthisushanthchowdary@gmail.com">Email</a>
+        </div>
     </div>
 
     <!-- ═══════════════════════ HERO ═══════════════════════ -->
-    <section id="hero" class="hero">
-        <div class="particles" aria-hidden="true">
-            <span class="particle"></span><span class="particle"></span>
-            <span class="particle"></span><span class="particle"></span>
-            <span class="particle"></span><span class="particle"></span>
-            <span class="particle"></span><span class="particle"></span>
-        </div>
-        <div class="hero-content">
-            <div class="hero-badge">⚡ <span id="typed-role">Electrical Engineering · IIT Tirupati</span></div>
-            <h1 class="hero-title">
-                <span class="hero-line">Hi, I'm <span class="accent">Sushanth</span></span>
-                <span class="hero-line">Chowdary<span class="accent">.</span></span>
-            </h1>
-            <p class="hero-subtitle">I build things that bridge <strong>hardware</strong> and <strong>software</strong> — from autonomous rovers and IoT sensor networks to full-stack web apps and AI pipelines.</p>
-            <div class="hero-cta">
-                <a href="#projects" class="btn btn-primary">View My Work</a>
-                <a href="resume.html" target="_blank" class="btn btn-outline">View / Print CV</a>
-            </div>
-            <div class="hero-socials">
-                <a href="https://github.com/Sushanth-Chowdary" target="_blank" aria-label="GitHub">
-                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                </a>
-                <a href="https://www.linkedin.com/in/sushanth-chowdary/" target="_blank" aria-label="LinkedIn">
-                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                </a>
-                <a href="mailto:pulivarthisushanthchowdary@gmail.com" aria-label="Email">
-                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
-                </a>
-            </div>
-        </div>
-        <div class="hero-visual">
-            <div class="hero-image-wrapper">
-                <img src="assets/images/profile.jpg" alt="Sushanth Chowdary Pulivarthi" class="hero-image">
-                <div class="hero-image-ring"></div>
-            </div>
-        </div>
-    </section>
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-art">
+                    <img src="assets/images/hero-illustration.png" alt="Sushanth Chowdary Illustration" class="hero-img">
+                </div>
 
-    <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title">About <span class="accent">Me</span></h2>
-            <div class="about-grid">
-                <div class="about-text">
-                    <p>I'm <strong>Sushanth Chowdary Pulivarthi</strong>, a third-year <strong>Electrical Engineering</strong> student at the <strong>Indian Institute of Technology, Tirupati</strong>. I sit at the intersection of hardware and software — designing PCBs by day and writing full-stack apps by night.</p>
-                    <p>I've built autonomous rovers with custom dual-PCB architectures, IoT air quality monitors with LoRa-to-cloud pipelines, and full-stack task management apps with React and PostgreSQL. Currently, I'm exploring algorithmic trading and deep learning.</p>
-                    <p>When I'm not engineering, I'm editing technical articles on Wikipedia or mentoring juniors in the Techmanics electronics group.</p>
-                </div>
-                <div class="about-stats">
-                    <div class="stat-card">
-                        <span class="stat-number" data-target="10">0</span><span class="stat-suffix">+</span>
-                        <span class="stat-label">Projects Built</span>
-                    </div>
-                    <div class="stat-card">
-                        <span class="stat-number" data-target="2">0</span>
-                        <span class="stat-label">Competition Wins</span>
-                    </div>
-                    <div class="stat-card">
-                        <span class="stat-number" data-target="7">0</span><span class="stat-suffix">+</span>
-                        <span class="stat-label">Certifications</span>
-                    </div>
-                    <div class="stat-card">
-                        <span class="stat-number" data-target="100">0</span><span class="stat-suffix">%</span>
-                        <span class="stat-label">10th Score</span>
+                <div class="hero-copy">
+                    <h1 class="hero-heading" data-animate-words>
+                        Turning Vision Into Reality With Hardware &amp; Code.
+                    </h1>
+                    <p class="hero-desc">
+                        Hi, I'm <strong>Pulivarthi Sushanth Chowdary</strong> — an Electrical Engineering student at <strong>IIT Tirupati</strong> building autonomous rovers, custom PCBs, IoT sensor networks, full-stack web apps, and AI/ML pipelines.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="resume.html" target="_blank" class="btn-solid">
+                            Resume
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                        </a>
+                        <a href="#contact" class="btn-link">Contact</a>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- ═══════════════════════ EDUCATION ═══════════════════════ -->
-    <section id="education" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Education</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2023 — 2027</span>
-                        <h3>Indian Institute of Technology, Tirupati</h3>
-                        <p>B.Tech. in Electrical Engineering</p>
+            <!-- Spinning Hire Me Circular Badge (CodeBucks Signature) -->
+            <div class="hire-me-wrap">
+                <svg class="circular-text" viewBox="0 0 200 200" width="144" height="144">
+                    <defs>
+                        <path id="circlePath" d="M 100, 100 m -74, 0 a 74,74 0 1,1 148,0 a 74,74 0 1,1 -148,0"/>
+                    </defs>
+                    <text font-size="15.5" font-weight="600" letter-spacing="2.4">
+                        <textPath href="#circlePath">
+                            Electrical Engineer • Full-Stack Dev •
+                        </textPath>
+                    </text>
+                </svg>
+                <a href="mailto:pulivarthisushanthchowdary@gmail.com" class="hire-me-btn">Hire Me</a>
+            </div>
+
+            <!-- Lightbulb Illustration -->
+            <div class="hero-lightbulb" aria-hidden="true">
+                <img src="assets/icons/lightbulb.svg" alt="">
+            </div>
+        </section>
+
+        <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="big-title">Passion Fuels Purpose!</h2>
+
+                <div class="about-layout">
+                    <div class="about-bio">
+                        <h3 class="sub-label">BIOGRAPHY</h3>
+                        <p>
+                            Hi, I'm <strong>Sushanth Chowdary Pulivarthi</strong>, an Electrical Engineering undergraduate at the <strong>Indian Institute of Technology, Tirupati</strong> (2023–2027), passionate about bridging physical hardware with clean software.
+                        </p>
+                        <p>
+                            On the hardware side, I design multi-layer PCBs in KiCad, build autonomous rovers with Jetson Orin Nano and Arduino Mega, and engineer LoRa-based IoT environmental monitors.
+                        </p>
+                        <p>
+                            On the software side, I build full-stack web apps with React, Node.js, and PostgreSQL, write Python algorithmic trading backtesting engines, and contribute technical articles on Wikipedia.
+                        </p>
+                    </div>
+
+                    <div class="about-photo-card brutal-box">
+                        <img src="assets/images/profile.jpg" alt="Pulivarthi Sushanth Chowdary">
+                    </div>
+
+                    <div class="about-metrics">
+                        <div class="metric-item">
+                            <span class="metric-val" data-target="10">0</span><span class="metric-plus">+</span>
+                            <span class="metric-label">Projects Completed</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-val" data-target="2">0</span>
+                            <span class="metric-label">1st Place Wins</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-val" data-target="6">0</span><span class="metric-plus">+</span>
+                            <span class="metric-label">Certifications</span>
+                        </div>
                     </div>
                 </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2023</span>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════ SKILLS (RADIAL ORBIT) ═══════════════════════ -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="big-title">Skills</h2>
+
+                <!-- Desktop Radial Orbit (CodeBucks signature circularLight/circularDark) -->
+                <div class="skills-orbit">
+                    <div class="skill-center">Engineer</div>
+                    <span class="skill-node" style="--x: -20vw; --y: 2vw;">C / C++</span>
+                    <span class="skill-node" style="--x: -5vw; --y: -10vw;">Python</span>
+                    <span class="skill-node" style="--x: 20vw; --y: 6vw;">JavaScript</span>
+                    <span class="skill-node" style="--x: 0vw; --y: 12vw;">React.js</span>
+                    <span class="skill-node" style="--x: -20vw; --y: -15vw;">Node.js</span>
+                    <span class="skill-node" style="--x: 15vw; --y: -12vw;">KiCad PCB</span>
+                    <span class="skill-node" style="--x: 32vw; --y: -5vw;">PostgreSQL</span>
+                    <span class="skill-node" style="--x: 0vw; --y: -20vw;">Embedded C</span>
+                    <span class="skill-node" style="--x: -25vw; --y: 18vw;">TensorFlow</span>
+                    <span class="skill-node" style="--x: 18vw; --y: 18vw;">Verilog / VLSI</span>
+                    <span class="skill-node" style="--x: -34vw; --y: -3vw;">LTspice</span>
+                    <span class="skill-node" style="--x: 30vw; --y: 12vw;">Git / Linux</span>
+                </div>
+
+                <!-- Mobile & Detailed Skill Breakdown -->
+                <div class="skills-fallback-grid">
+                    <div class="brutal-card skill-group">
+                        <h4>Languages</h4>
+                        <p>C, C++, Python, JavaScript, SQL, Matlab, Verilog, Embedded C</p>
+                    </div>
+                    <div class="brutal-card skill-group">
+                        <h4>Web &amp; Databases</h4>
+                        <p>React.js, Node.js, Express.js, HTML/CSS, REST APIs, PostgreSQL, Firebase, MQTT</p>
+                    </div>
+                    <div class="brutal-card skill-group">
+                        <h4>Hardware &amp; AI/ML</h4>
+                        <p>KiCad, LTspice, Vivado, Ansys HFSS, Arduino, Jetson Orin, Pandas, NumPy, TensorFlow</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════ EXPERIENCE & EDUCATION ═══════════════════════ -->
+        <section id="experience" class="section">
+            <div class="container">
+                <h2 class="big-title">Experience</h2>
+                <div class="timeline-wrap">
+                    <div class="timeline-line"></div>
+
+                    <div class="timeline-entry">
+                        <span class="timeline-ring"></span>
+                        <h3>Technical Content Editor <a href="https://en.wikipedia.org" target="_blank" class="accent-link">@Wikipedia</a></h3>
+                        <span class="timeline-meta">Feb 2026 — Present | Part-time, Remote</span>
+                        <p>Authored and curated technical documentation covering complex software paradigms, algorithms, and deep learning architectures. Executed rigorous peer-reviews utilizing version control workflows to maintain accuracy.</p>
+                    </div>
+
+                    <div class="timeline-entry">
+                        <span class="timeline-ring"></span>
+                        <h3>TI BYTE Mentorship Mentee <span class="accent-link">@Texas Instruments</span></h3>
+                        <span class="timeline-meta">May 2025 — Aug 2025 | Mentorship Program</span>
+                        <p>Completed intensive training on Linear Networks, RC Circuits, Fourier &amp; Laplace Transforms, and Op-Amps. Designed the detection algorithm and circuit schematic for a Distraction Monitoring Wristband under Prof. Ramanujan.</p>
+                    </div>
+
+                    <div class="timeline-entry">
+                        <span class="timeline-ring"></span>
+                        <h3>Member, Electronics Group <span class="accent-link">@IIT Tirupati Techmanics</span></h3>
+                        <span class="timeline-meta">Present | Tirupati, India</span>
+                        <p>Coordinated hardware integration and firmware deployment across multi-disciplinary teams on robotic platforms, winning 1st place in both Sovaran Autonomous Robot and Line-Following Robot competitions.</p>
+                    </div>
+                </div>
+
+                <h2 class="big-title mt-section">Education</h2>
+                <div class="timeline-wrap">
+                    <div class="timeline-line"></div>
+
+                    <div class="timeline-entry">
+                        <span class="timeline-ring"></span>
+                        <h3>Bachelor of Technology in Electrical Engineering</h3>
+                        <span class="timeline-meta">2023 — 2027 | Indian Institute of Technology, Tirupati</span>
+                        <p>Coursework &amp; focus in Embedded Systems, VLSI/CMOS, RF &amp; Antennas, Control Systems, Data Structures &amp; Algorithms, and Full-Stack Software Engineering.</p>
+                    </div>
+
+                    <div class="timeline-entry">
+                        <span class="timeline-ring"></span>
                         <h3>Senior Secondary (Class XII)</h3>
-                        <p>State Board · <strong>92.4%</strong></p>
+                        <span class="timeline-meta">2023 | State Board</span>
+                        <p>Completed higher secondary education with focus on Mathematics, Physics, and Chemistry.</p>
                     </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2021</span>
+
+                    <div class="timeline-entry">
+                        <span class="timeline-ring"></span>
                         <h3>Secondary (Class X)</h3>
-                        <p>State Board · <strong>100%</strong></p>
+                        <span class="timeline-meta">2021 | State Board</span>
+                        <p>Completed secondary school education.</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ═══════════════════════ EXPERIENCE ═══════════════════════ -->
-    <section id="experience" class="section">
-        <div class="container">
-            <h2 class="section-title">Experience</h2>
-            <div class="experience-grid">
-                <div class="exp-card">
-                    <div class="exp-header">
-                        <div>
-                            <h3>Technical Content Editor</h3>
-                            <span class="exp-company">Wikipedia · Part-time, Remote</span>
+        <!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="big-title">Imagination Trumps Knowledge!</h2>
+
+                <div class="filter-bar">
+                    <button class="filter-pill active" data-filter="all">All</button>
+                    <button class="filter-pill" data-filter="hardware">Hardware</button>
+                    <button class="filter-pill" data-filter="software">Software</button>
+                    <button class="filter-pill" data-filter="ai">AI / Data</button>
+                </div>
+
+                <div class="projects-showcase">
+                    <!-- Featured Project 1 -->
+                    <article class="featured-project brutal-box" data-category="hardware">
+                        <div class="featured-img">
+                            <img src="assets/images/project-rover.jpg" alt="Autonomous Mars Rover Prototype" loading="lazy">
                         </div>
-                        <span class="exp-date">Feb 2026 — Present</span>
+                        <div class="featured-body">
+                            <span class="project-kind">Featured Hardware Project</span>
+                            <h3>Autonomous Mars Rover Prototype</h3>
+                            <p>Dual-PCB architecture isolating high-current power (4-layer board, 22.2V LiPo) from low-voltage logic (2-layer board) via a 20-pin IDC interface. Integrates six 12V planetary gear motors, Cytron MD20A drivers, Arduino Mega, Jetson Orin Nano, and hierarchical blade-fuse protection.</p>
+                            <div class="tech-pills">
+                                <span>KiCad</span><span>Jetson Orin</span><span>Arduino Mega</span><span>C++</span><span>Python</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Featured Project 2 -->
+                    <article class="featured-project brutal-box" data-category="hardware">
+                        <div class="featured-img">
+                            <img src="assets/images/project-aqi.jpg" alt="Real-Time AQI Monitoring System" loading="lazy">
+                        </div>
+                        <div class="featured-body">
+                            <span class="project-kind">Featured IoT / Embedded Project</span>
+                            <h3>Real-Time AQI Monitoring System</h3>
+                            <p>Custom KiCad PCBs interfacing MPM10-AD Laser PM and MiCS-6814 air quality sensors to distinguish PM1 and PM2.5 levels. Real-time DAQ pipeline transmits metrics over LoRa to an ESP32 and cloud database (Firebase/MQTT) for live mobile visualization.</p>
+                            <div class="tech-pills">
+                                <span>KiCad</span><span>LoRa</span><span>ESP32</span><span>MQTT</span><span>Firebase</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Grid Projects -->
+                    <div class="projects-two-col">
+                        <article class="small-project brutal-box" data-category="software">
+                            <span class="project-kind">Full-Stack Web</span>
+                            <h3>Task Management Web App</h3>
+                            <p>React.js (Hooks) + Node.js + Express.js task manager backed by PostgreSQL with JWT authentication, MVC architecture, and GitHub Pages deployment.</p>
+                            <div class="tech-pills">
+                                <span>React.js</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>JWT</span>
+                            </div>
+                        </article>
+
+                        <article class="small-project brutal-box" data-category="ai">
+                            <span class="project-kind">Quantitative / AI</span>
+                            <h3>Algorithmic Trading &amp; Data Pipeline</h3>
+                            <p>Modular Python backtesting engine using Pandas &amp; NumPy with layered architecture separating data ingestion, strategy execution, and logging.</p>
+                            <div class="tech-pills">
+                                <span>Python</span><span>Pandas</span><span>NumPy</span><span>Unit Testing</span>
+                            </div>
+                        </article>
+
+                        <article class="small-project brutal-box" data-category="hardware">
+                            <span class="project-kind">RF &amp; VLSI</span>
+                            <h3>RF Antenna &amp; 45nm CMOS Design</h3>
+                            <p>1.5 GHz rectangular patch antenna simulated in Ansys HFSS. 45nm CMOS logic characterization, SRAM cells, full-adders, and 4.8 GHz root locus analysis.</p>
+                            <div class="tech-pills">
+                                <span>Ansys HFSS</span><span>Vivado</span><span>Verilog</span><span>LTspice</span>
+                            </div>
+                        </article>
+
+                        <article class="small-project brutal-box" data-category="hardware">
+                            <span class="project-kind">Sustainable Energy</span>
+                            <h3>Energy-Harvesting Tile &amp; Wristband</h3>
+                            <p>Piezoelectric + electromagnetic floor tile (AC→DC supercapacitor storage) and Texas Instruments Distraction Monitoring Wristband.</p>
+                            <div class="tech-pills">
+                                <span>Circuit Design</span><span>KiCad</span><span>LTspice</span><span>Embedded C</span>
+                            </div>
+                        </article>
                     </div>
-                    <ul class="exp-list">
-                        <li>Authored high-quality technical documentation covering complex software paradigms, algorithms, and deep learning architectures for a global open-source community.</li>
-                        <li>Executed rigorous peer-reviews on user-submitted content, utilizing version control methodologies to maintain data integrity and accuracy.</li>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════ AWARDS & CERTIFICATIONS ═══════════════════════ -->
+        <section id="awards" class="section">
+            <div class="container">
+                <h2 class="big-title">Awards &amp; Certifications</h2>
+
+                <div class="awards-grid">
+                    <div class="award-card brutal-box">
+                        <div class="award-img-wrap">
+                            <img src="assets/images/achievement-autonomous-robot.jpg" alt="Sovaran Autonomous Robot 1st Place" loading="lazy">
+                        </div>
+                        <div class="award-body">
+                            <span class="project-kind">1st Place · ₹3,000 Prize</span>
+                            <h3>Sovaran Autonomous Robot</h3>
+                            <p>Tachyon Tech Festival (2024) — 1st place champion in autonomous robotics.</p>
+                        </div>
+                    </div>
+
+                    <div class="award-card brutal-box">
+                        <div class="award-img-wrap">
+                            <img src="assets/images/achievement-line-follower.jpg" alt="Line-Following Robot 1st Place" loading="lazy">
+                        </div>
+                        <div class="award-body">
+                            <span class="project-kind">1st Place · ₹2,500 Prize</span>
+                            <h3>Line-Following Robot</h3>
+                            <p>Tachyon Tech Festival (2024) — 1st place champion in the line-following challenge.</p>
+                        </div>
+                    </div>
+
+                    <div class="award-card brutal-box">
+                        <div class="award-img-wrap">
+                            <img src="assets/images/achievement-texas-instruments.jpg" alt="Texas Instruments BYTE Mentorship" loading="lazy">
+                        </div>
+                        <div class="award-body">
+                            <span class="project-kind">Industry Mentorship</span>
+                            <h3>Texas Instruments BYTE</h3>
+                            <p>Selected mentee; certified in circuit design under Prof. Ramanujan.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="certs-list brutal-box">
+                    <h3>Coursework &amp; Certifications</h3>
+                    <ul>
+                        <li><strong>Texas Instruments BYTE Mentorship Program</strong> — Circuit Design &amp; Simulation</li>
+                        <li><strong>The Complete Full-Stack Web Development Bootcamp</strong> — Dr. Angela Yu (Udemy)</li>
+                        <li><strong>Deep Learning: Convolutional Neural Networks in Python</strong> — Lazy Programmer Inc.</li>
+                        <li><strong>Deep Learning: Recurrent Neural Networks in Python</strong> — Lazy Programmer Inc.</li>
+                        <li><strong>JavaScript Data Structures &amp; Algorithms + LeetCode</strong> — Scott Barrett</li>
+                        <li><strong>Byte-to-Board (Tachyon 2024) &amp; Analog Mastery (Tirusava 2025)</strong> — Round 2 Finalist</li>
                     </ul>
                 </div>
-                <div class="exp-card">
-                    <div class="exp-header">
-                        <div>
-                            <h3>TI BYTE Mentorship Program (Mentee)</h3>
-                            <span class="exp-company">Texas Instruments</span>
-                        </div>
-                        <span class="exp-date">May 2025 — Aug 2025</span>
-                    </div>
-                    <ul class="exp-list">
-                        <li>Completed six-week workshop on Linear Networks, RC Circuits, Fourier &amp; Laplace Transforms, Diode Circuits, and Op-Amps.</li>
-                        <li>Built a Distraction Monitoring Wristband — designed the detection algorithm, schematic, and hardware integration.</li>
-                        <li>Collaborated in cross-functional sessions and earned industry certification under Professor Ramanujan's mentorship.</li>
-                    </ul>
-                </div>
-                <div class="exp-card">
-                    <div class="exp-header">
-                        <div>
-                            <h3>Member, Electronics Group</h3>
-                            <span class="exp-company">IIT Tirupati Techmanics</span>
-                        </div>
-                        <span class="exp-date">Present</span>
-                    </div>
-                    <ul class="exp-list">
-                        <li>Facilitated collaboration across multi-disciplinary teams to coordinate hardware integration and firmware deployment on complex robotic platforms.</li>
-                        <li>Spearheaded rapid prototyping cycles for autonomous robots, leading teams to 1st-place finishes in multiple competitions.</li>
-                    </ul>
-                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
-    <section id="projects" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
-            <div class="project-filters">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="hardware">Hardware</button>
-                <button class="filter-btn" data-filter="software">Software</button>
-                <button class="filter-btn" data-filter="ai">AI / ML</button>
-            </div>
-            <div class="projects-grid">
+        <!-- ═══════════════════════ CONTACT ═══════════════════════ -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="big-title">Let's Connect!</h2>
 
-                <!-- Project 1: Mars Rover -->
-                <div class="project-card" data-category="hardware">
-                    <div class="project-image">
-                        <img src="assets/images/project-rover.jpg" alt="Autonomous Mars Rover" loading="lazy">
-                        <div class="project-overlay">
-                            <span class="project-tag">Hardware / Robotics</span>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>Autonomous Mars Rover Prototype</h3>
-                        <p>Dual-PCB architecture with 22.2V LiPo power system, 6 planetary gear motors, Jetson Orin Nano, and hierarchical fuse protection. Full sensor fusion for autonomous navigation.</p>
-                        <div class="project-tech">
-                            <span>KiCad</span><span>Arduino</span><span>Jetson Orin</span><span>C++</span><span>Python</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2: AQI -->
-                <div class="project-card" data-category="hardware">
-                    <div class="project-image">
-                        <img src="assets/images/project-aqi.jpg" alt="AQI Monitoring System" loading="lazy">
-                        <div class="project-overlay">
-                            <span class="project-tag">IoT / Embedded</span>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>Real-Time AQI Monitoring System</h3>
-                        <p>Custom PCB-based environmental monitor with MPM10-AD Laser PM sensor. LoRa wireless pipeline to ESP32, cloud database, and real-time mobile visualization.</p>
-                        <div class="project-tech">
-                            <span>KiCad</span><span>LoRa</span><span>ESP32</span><span>MQTT</span><span>Firebase</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3: Full-Stack App -->
-                <div class="project-card" data-category="software">
-                    <div class="project-image placeholder-img" data-icon="🗂️">
-                        <div class="project-overlay">
-                            <span class="project-tag">Full-Stack Web</span>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>Task Management Web App</h3>
-                        <p>Full-stack task manager with React.js (Hooks) frontend, Node.js + Express.js backend, PostgreSQL database. JWT authentication, MVC pattern, deployed on GitHub Pages.</p>
-                        <div class="project-tech">
-                            <span>React.js</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>JWT</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 4: Algorithmic Trading -->
-                <div class="project-card" data-category="ai">
-                    <div class="project-image placeholder-img" data-icon="📈">
-                        <div class="project-overlay">
-                            <span class="project-tag">Data / AI</span>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>Algorithmic Trading Engine</h3>
-                        <p>Modular backtesting engine in Python with Pandas and NumPy. Layered architecture separating data ingestion, strategy execution, and performance logging.</p>
-                        <div class="project-tech">
-                            <span>Python</span><span>Pandas</span><span>NumPy</span><span>Git</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 5: RF & VLSI -->
-                <div class="project-card" data-category="hardware">
-                    <div class="project-image placeholder-img" data-icon="📡">
-                        <div class="project-overlay">
-                            <span class="project-tag">RF / VLSI</span>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>RF &amp; VLSI Circuit Design</h3>
-                        <p>1.5 GHz rectangular patch antenna in Ansys HFSS. 45nm CMOS characterization, SRAM cells, full-adder circuits, and root locus analysis at 4.8 GHz.</p>
-                        <div class="project-tech">
-                            <span>Ansys HFSS</span><span>Vivado</span><span>Verilog</span><span>LTspice</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 6: Energy Harvesting Tile -->
-                <div class="project-card" data-category="hardware">
-                    <div class="project-image placeholder-img" data-icon="⚡">
-                        <div class="project-overlay">
-                            <span class="project-tag">Energy Systems</span>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>Energy-Harvesting Floor Tile</h3>
-                        <p>Piezoelectric and electromagnetic generator design converting foot-step energy (AC→DC) and storing in supercapacitor for sustainable power generation.</p>
-                        <div class="project-tech">
-                            <span>Circuit Design</span><span>KiCad</span><span>LTspice</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- ═══════════════════════ SKILLS ═══════════════════════ -->
-    <section id="skills" class="section">
-        <div class="container">
-            <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
-            <div class="skills-grid">
-                <div class="skill-category-card">
-                    <div class="skill-icon">💻</div>
-                    <h3>Programming</h3>
-                    <div class="skill-tags">
-                        <span>C</span><span>C++</span><span>Python</span><span>JavaScript</span><span>SQL</span><span>Matlab</span><span>Verilog</span><span>Embedded C</span>
-                    </div>
-                </div>
-                <div class="skill-category-card">
-                    <div class="skill-icon">🌐</div>
-                    <h3>Web &amp; Frameworks</h3>
-                    <div class="skill-tags">
-                        <span>React.js</span><span>Node.js</span><span>Express.js</span><span>HTML/CSS</span><span>REST APIs</span><span>EJS</span><span>Bootstrap</span>
-                    </div>
-                </div>
-                <div class="skill-category-card">
-                    <div class="skill-icon">🔧</div>
-                    <h3>Hardware &amp; Tools</h3>
-                    <div class="skill-tags">
-                        <span>KiCad</span><span>LTspice</span><span>Vivado</span><span>Arduino IDE</span><span>Ansys HFSS</span><span>ModelSim</span><span>LabView</span>
-                    </div>
-                </div>
-                <div class="skill-category-card">
-                    <div class="skill-icon">🧠</div>
-                    <h3>AI / ML &amp; Data</h3>
-                    <div class="skill-tags">
-                        <span>Pandas</span><span>NumPy</span><span>TensorFlow</span><span>CNNs</span><span>RNNs</span><span>Deep Learning</span>
-                    </div>
-                </div>
-                <div class="skill-category-card">
-                    <div class="skill-icon">☁️</div>
-                    <h3>Databases &amp; Cloud</h3>
-                    <div class="skill-tags">
-                        <span>PostgreSQL</span><span>Firebase</span><span>MQTT</span><span>Git/GitHub</span><span>Linux</span><span>CI/CD</span>
-                    </div>
-                </div>
-                <div class="skill-category-card">
-                    <div class="skill-icon">📐</div>
-                    <h3>CS Fundamentals</h3>
-                    <div class="skill-tags">
-                        <span>DSA</span><span>OOP</span><span>SoC</span><span>VLSI</span><span>System Design</span><span>MVC</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ═══════════════════════ ACHIEVEMENTS ═══════════════════════ -->
-    <section id="achievements" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Awards &amp; <span class="accent">Achievements</span></h2>
-            <div class="achievements-grid">
-                <div class="achievement-card">
-                    <img src="assets/images/achievement-autonomous-robot.jpg" alt="Autonomous Robot Win" loading="lazy">
-                    <div class="achievement-info">
-                        <span class="achievement-badge">🥇 1st Place</span>
-                        <h3>Sovaran Autonomous Robot</h3>
-                        <p>Tachyon Tech Festival 2024 — Won ₹3,000 prize for building the top autonomous robot.</p>
-                    </div>
-                </div>
-                <div class="achievement-card">
-                    <img src="assets/images/achievement-line-follower.jpg" alt="Line Follower Win" loading="lazy">
-                    <div class="achievement-info">
-                        <span class="achievement-badge">🥇 1st Place</span>
-                        <h3>Line-Following Robot</h3>
-                        <p>Tachyon Tech Festival 2024 — Won ₹2,500 for the best line-following robot.</p>
-                    </div>
-                </div>
-                <div class="achievement-card">
-                    <img src="assets/images/achievement-texas-instruments.jpg" alt="Texas Instruments" loading="lazy">
-                    <div class="achievement-info">
-                        <span class="achievement-badge">🎓 Certified</span>
-                        <h3>Texas Instruments BYTE</h3>
-                        <p>Selected for the TI BYTE Mentorship Program. Circuit design certification under Prof. Ramanujan.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ═══════════════════════ CERTIFICATIONS ═══════════════════════ -->
-    <section id="certifications" class="section">
-        <div class="container">
-            <h2 class="section-title">Certifications</h2>
-            <div class="cert-grid">
-                <div class="cert-card">
-                    <span class="cert-icon">📜</span>
-                    <h4>TI BYTE Mentorship Program</h4>
-                    <span class="cert-issuer">Texas Instruments</span>
-                </div>
-                <div class="cert-card">
-                    <span class="cert-icon">🌐</span>
-                    <h4>Complete Web Development Bootcamp</h4>
-                    <span class="cert-issuer">Dr. Angela Yu · Udemy</span>
-                </div>
-                <div class="cert-card">
-                    <span class="cert-icon">🌐</span>
-                    <h4>Full-Stack Web Development Bootcamp</h4>
-                    <span class="cert-issuer">Dr. Angela Yu · Udemy</span>
-                </div>
-                <div class="cert-card">
-                    <span class="cert-icon">🧠</span>
-                    <h4>Deep Learning: CNNs in Python</h4>
-                    <span class="cert-issuer">Lazy Programmer Inc. · Udemy</span>
-                </div>
-                <div class="cert-card">
-                    <span class="cert-icon">🧠</span>
-                    <h4>Deep Learning: RNNs in Python</h4>
-                    <span class="cert-issuer">Lazy Programmer Inc. · Udemy</span>
-                </div>
-                <div class="cert-card">
-                    <span class="cert-icon">📊</span>
-                    <h4>JavaScript DSA + LeetCode</h4>
-                    <span class="cert-issuer">Scott Barrett · Udemy</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ═══════════════════════ CONTACT ═══════════════════════ -->
-    <section id="contact" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
-            <p class="section-subtitle">I'm always open to discussing new projects, creative ideas, or opportunities. Feel free to reach out!</p>
-            <div class="contact-grid">
-                <div class="contact-cards">
-                    <a href="mailto:pulivarthisushanthchowdary@gmail.com" class="contact-card">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
-                        <div>
-                            <h4>Email</h4>
-                            <span>pulivarthisushanthchowdary@gmail.com</span>
-                        </div>
+                <div class="contact-grid">
+                    <a href="mailto:pulivarthisushanthchowdary@gmail.com" class="contact-box brutal-box">
+                        <span class="contact-label">Personal Email</span>
+                        <strong>pulivarthisushanthchowdary@gmail.com</strong>
                     </a>
-                    <a href="mailto:ee23b044@iittp.ac.in" class="contact-card">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
-                        <div>
-                            <h4>Institute Email</h4>
-                            <span>ee23b044@iittp.ac.in</span>
-                        </div>
+                    <a href="mailto:ee23b044@iittp.ac.in" class="contact-box brutal-box">
+                        <span class="contact-label">Institute Email</span>
+                        <strong>ee23b044@iittp.ac.in</strong>
                     </a>
-                    <a href="tel:+919347683887" class="contact-card">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-                        <div>
-                            <h4>Phone</h4>
-                            <span>+91 93476 83887</span>
-                        </div>
+                    <a href="tel:+919347683887" class="contact-box brutal-box">
+                        <span class="contact-label">Phone</span>
+                        <strong>+91 93476 83887</strong>
                     </a>
-                    <a href="https://www.linkedin.com/in/sushanth-chowdary/" target="_blank" class="contact-card">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                        <div>
-                            <h4>LinkedIn</h4>
-                            <span>sushanth-chowdary</span>
-                        </div>
+                    <a href="https://www.linkedin.com/in/sushanth-chowdary/" target="_blank" class="contact-box brutal-box">
+                        <span class="contact-label">LinkedIn</span>
+                        <strong>linkedin.com/in/sushanth-chowdary</strong>
                     </a>
-                    <a href="https://github.com/Sushanth-Chowdary" target="_blank" class="contact-card">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                        <div>
-                            <h4>GitHub</h4>
-                            <span>Sushanth-Chowdary</span>
-                        </div>
+                    <a href="https://github.com/Sushanth-Chowdary" target="_blank" class="contact-box brutal-box">
+                        <span class="contact-label">GitHub</span>
+                        <strong>github.com/Sushanth-Chowdary</strong>
+                    </a>
+                    <a href="resume.html" target="_blank" class="contact-box brutal-box">
+                        <span class="contact-label">Curriculum Vitae</span>
+                        <strong>View / Print Standard CV ↗</strong>
                     </a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
     <footer class="footer">
-        <div class="container footer-content">
-            <span class="footer-logo">SC<span class="accent">.</span></span>
-            <p>Designed &amp; Built by Sushanth Chowdary &copy; 2026</p>
-            <div class="footer-links">
-                <a href="https://github.com/Sushanth-Chowdary" target="_blank">GitHub</a>
-                <a href="https://www.linkedin.com/in/sushanth-chowdary/" target="_blank">LinkedIn</a>
-                <a href="mailto:pulivarthisushanthchowdary@gmail.com">Email</a>
-            </div>
+        <div class="container footer-inner">
+            <span>2026 &copy; All Rights Reserved.</span>
+            <span>Built with <span class="heart">&#9825;</span> by <a href="#home">Sushanth Chowdary</a></span>
+            <a href="mailto:pulivarthisushanthchowdary@gmail.com" class="say-hello">Say Hello</a>
         </div>
     </footer>
-
-    <button id="back-to-top" aria-label="Back to top" title="Back to top">↑</button>
 
     <script src="index.js"></script>
 </body>
