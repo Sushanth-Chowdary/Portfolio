@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sushanth Chowdary — Resume</title>
+    <style>
+        /* ═══ PRINT-PERFECT PROFESSIONAL CV ═══ */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+            color: #1a1a2e;
+            background: #fff;
+            font-size: 10.5pt;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .page {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 36px 48px;
+        }
+
+        /* ── HEADER ── */
+        .header {
+            text-align: center;
+            padding-bottom: 16px;
+            border-bottom: 2.5px solid #2d3561;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            font-size: 22pt;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: #1a1a2e;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+
+        .header-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 6px 20px;
+            font-size: 9.5pt;
+            color: #444;
+        }
+
+        .header-links a {
+            color: #2d3561;
+            text-decoration: none;
+        }
+
+        .header-links span.sep { color: #bbb; }
+
+        /* ── SECTIONS ── */
+        .section {
+            margin-bottom: 18px;
+        }
+
+        .section-title {
+            font-size: 11pt;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #2d3561;
+            border-bottom: 1.5px solid #e0e0e0;
+            padding-bottom: 4px;
+            margin-bottom: 10px;
+        }
+
+        /* ── ENTRY (job/project) ── */
+        .entry {
+            margin-bottom: 12px;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .entry-title {
+            font-weight: 700;
+            font-size: 10.5pt;
+        }
+
+        .entry-org {
+            font-weight: 500;
+            font-style: italic;
+            color: #555;
+        }
+
+        .entry-date {
+            font-size: 9.5pt;
+            color: #666;
+            white-space: nowrap;
+        }
+
+        .entry-subtitle {
+            font-size: 9.5pt;
+            color: #666;
+            margin-bottom: 4px;
+        }
+
+        .entry ul {
+            padding-left: 18px;
+            margin-top: 4px;
+        }
+
+        .entry li {
+            margin-bottom: 3px;
+            font-size: 10pt;
+            color: #333;
+        }
+
+        /* ── SKILLS ROW ── */
+        .skills-row {
+            display: flex;
+            gap: 4px;
+            margin-bottom: 6px;
+            font-size: 10pt;
+        }
+
+        .skills-row .label {
+            font-weight: 600;
+            color: #2d3561;
+            white-space: nowrap;
+            min-width: 170px;
+        }
+
+        .skills-row .value {
+            color: #333;
+        }
+
+        /* ── EDUCATION ROW ── */
+        .edu-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 4px;
+        }
+
+        .edu-row .left { font-weight: 600; }
+        .edu-row .right { font-size: 9.5pt; color: #666; }
+
+        .edu-detail {
+            font-size: 9.5pt;
+            color: #555;
+            margin-bottom: 10px;
+            padding-left: 2px;
+        }
+
+        /* ── CERTS / AWARDS GRID ── */
+        .compact-list {
+            columns: 2;
+            column-gap: 24px;
+            font-size: 10pt;
+        }
+
+        .compact-list li {
+            margin-bottom: 4px;
+            break-inside: avoid;
+            color: #333;
+            padding-left: 4px;
+        }
+
+        /* ── PRINT ACTION BAR (hidden on print) ── */
+        .print-bar {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            display: flex;
+            gap: 10px;
+            z-index: 100;
+        }
+        .print-btn {
+            background: #2d3561;
+            color: #fff;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 9.5pt;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(45, 53, 97, 0.3);
+            text-decoration: none;
+            transition: transform 0.2s, background 0.2s;
+        }
+        .print-btn:hover { transform: translateY(-2px); background: #1a1a2e; }
+        .print-btn.secondary { background: #fff; color: #2d3561; border: 1.5px solid #2d3561; }
+
+        /* ── PRINT ── */
+        @media print {
+            body { font-size: 10pt; }
+            .page { padding: 24px 36px; }
+            .header { page-break-after: avoid; }
+            .section { page-break-inside: avoid; }
+            .print-bar { display: none !important; }
+        }
+    </style>
+</head>
+<body>
+<div class="print-bar">
+    <a href="index.html" class="print-btn secondary">← Portfolio</a>
+    <button onclick="window.print()" class="print-btn">Print / Save PDF</button>
+</div>
+<div class="page">
+
+    <!-- ═══ HEADER ═══ -->
+    <div class="header">
+        <h1>Pulivarthi Sushanth Chowdary</h1>
+        <div class="header-links">
+            <span>+91 93476 83887</span>
+            <span class="sep">|</span>
+            <a href="mailto:pulivarthisushanthchowdary@gmail.com">pulivarthisushanthchowdary@gmail.com</a>
+            <span class="sep">|</span>
+            <a href="https://www.linkedin.com/in/sushanth-chowdary/" target="_blank">linkedin.com/in/sushanth-chowdary</a>
+            <span class="sep">|</span>
+            <a href="https://github.com/Sushanth-Chowdary" target="_blank">github.com/Sushanth-Chowdary</a>
+            <span class="sep">|</span>
+            <a href="https://sushanth-chowdary.github.io/Portfolio/" target="_blank">Portfolio</a>
+        </div>
+    </div>
+
+    <!-- ═══ EDUCATION ═══ -->
+    <div class="section">
+        <div class="section-title">Education</div>
+        <div class="edu-row">
+            <span class="left">Indian Institute of Technology, Tirupati</span>
+            <span class="right">2023 — 2027</span>
+        </div>
+        <div class="edu-detail">Bachelor of Technology in Electrical Engineering</div>
+
+        <div class="edu-row">
+            <span class="left">Senior Secondary (Class XII) — State Board</span>
+            <span class="right">2023 · 92.4%</span>
+        </div>
+        <div class="edu-row">
+            <span class="left">Secondary (Class X) — State Board</span>
+            <span class="right">2021 · 100%</span>
+        </div>
+    </div>
+
+    <!-- ═══ TECHNICAL SKILLS ═══ -->
+    <div class="section">
+        <div class="section-title">Technical Skills</div>
+        <div class="skills-row">
+            <span class="label">Languages:</span>
+            <span class="value">C, C++, Python, JavaScript, SQL, Matlab, Verilog, Embedded C</span>
+        </div>
+        <div class="skills-row">
+            <span class="label">Web & Frameworks:</span>
+            <span class="value">React.js, Node.js, Express.js, HTML/CSS, RESTful APIs, EJS, Bootstrap</span>
+        </div>
+        <div class="skills-row">
+            <span class="label">AI/ML & Data:</span>
+            <span class="value">Pandas, NumPy, TensorFlow, CNNs, RNNs, Deep Learning</span>
+        </div>
+        <div class="skills-row">
+            <span class="label">Hardware & EDA Tools:</span>
+            <span class="value">KiCad, LTspice, Vivado, Ansys HFSS, Arduino IDE, ModelSim, LabView</span>
+        </div>
+        <div class="skills-row">
+            <span class="label">Databases & DevOps:</span>
+            <span class="value">PostgreSQL, Firebase, MQTT, Git/GitHub, Linux, CI/CD</span>
+        </div>
+        <div class="skills-row">
+            <span class="label">Core Concepts:</span>
+            <span class="value">Data Structures & Algorithms, OOP, System on Chip (SoC), VLSI, MVC Architecture</span>
+        </div>
+    </div>
+
+    <!-- ═══ EXPERIENCE ═══ -->
+    <div class="section">
+        <div class="section-title">Professional Experience</div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <span><span class="entry-title">Technical Content Editor</span> · <span class="entry-org">Wikipedia (Part-time, Remote)</span></span>
+                <span class="entry-date">Feb 2026 — Present</span>
+            </div>
+            <ul>
+                <li>Author and curate technical documentation covering complex software paradigms, algorithms, and deep learning architectures for a global open-source audience.</li>
+                <li>Execute rigorous peer-reviews on user-submitted content using version control methodologies to ensure factual accuracy and high data integrity.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <span><span class="entry-title">TI BYTE Mentorship Program — Mentee</span> · <span class="entry-org">Texas Instruments</span></span>
+                <span class="entry-date">May 2025 — Aug 2025</span>
+            </div>
+            <ul>
+                <li>Completed six-week intensive on Linear Networks, RC Circuits, Fourier & Laplace Transforms, Diode Circuits, and Op-Amp design.</li>
+                <li>Designed the detection algorithm and circuit schematic for a Distraction Monitoring Wristband; integrated hardware for a reliable, cost-effective alert system.</li>
+                <li>Earned industry certification in circuit design methodologies under the mentorship of Professor Ramanujan.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <span><span class="entry-title">Member, Electronics Group</span> · <span class="entry-org">IIT Tirupati Techmanics</span></span>
+                <span class="entry-date">Present</span>
+            </div>
+            <ul>
+                <li>Coordinate hardware integration and firmware deployment across multi-disciplinary teams (mechanical, electrical, software) on complex robotic platforms.</li>
+                <li>Led rapid prototyping cycles for autonomous robots, winning 1st place in two competitions at Tachyon Tech Festival 2024.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ═══ PROJECTS ═══ -->
+    <div class="section">
+        <div class="section-title">Projects</div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <span class="entry-title">Autonomous Mars Rover Prototype</span>
+                <span class="entry-date">Aug 2025 — Present</span>
+            </div>
+            <ul>
+                <li>Architected a dual-PCB system using KiCad — 4-layer power distribution board and 2-layer control board — optimizing signal integrity between high-current and low-voltage domains.</li>
+                <li>Engineered power management with a 22.2V LiPo battery, distributing 12V to six planetary gear motors (Cytron MD20A) and 7.5V to servo UBECs for stable continuous operation.</li>
+                <li>Integrated Arduino Mega and Jetson Orin Nano via a 20-pin IDC interface with sensor fusion (IMU, ultrasonic, camera) for autonomous navigation.</li>
+                <li>Designed a hierarchical safety architecture with 70-80A main fuse and dedicated subsystem fuses to prevent overcurrent events.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <span class="entry-title">Real-Time AQI Monitoring System</span>
+                <span class="entry-date">Feb 2025 — May 2025</span>
+            </div>
+            <ul>
+                <li>Developed custom PCBs (KiCad) to interface MPM10-AD Laser PM and MiCS-6814 sensors, distinguishing PM1 and PM2.5 for high-fidelity air quality tracking.</li>
+                <li>Built a real-time DAQ pipeline to capture, filter, and process raw sensor signals; transmitted metrics via LoRa to ESP32, then to cloud (Firebase/MQTT).</li>
+                <li>Designed a layered cloud backend feeding live data into a custom mobile app for real-time client-side visualization.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <span class="entry-title">Full-Stack Task Management Web Application</span>
+                <span class="entry-date">Jan 2025 — Mar 2025</span>
+            </div>
+            <ul>
+                <li>Built a React.js (Hooks) + Node.js + Express.js task manager with PostgreSQL, implementing MVC pattern and JWT authentication.</li>
+                <li>Engineered secure RESTful APIs with robust session management; deployed via GitHub Pages using a Git feature-branch workflow.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <span class="entry-title">Algorithmic Trading & Data Pipeline</span>
+                <span class="entry-date">Jan 2025 — Present</span>
+            </div>
+            <ul>
+                <li>Built a modular backtesting engine in Python (Pandas, NumPy) with layered architecture separating data ingestion, strategy execution, and performance logging.</li>
+                <li>Automated data pipelines with comprehensive unit tests, adhering to clean-code practices to reduce runtime errors.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <span class="entry-title">RF & VLSI/CMOS Circuit Design</span>
+                <span class="entry-date">Academic Projects</span>
+            </div>
+            <ul>
+                <li>Designed and simulated a 1.5 GHz rectangular patch antenna using Ansys HFSS; characterized 45nm CMOS logic gates (propagation delay, noise margin analysis).</li>
+                <li>Designed SRAM cells and full-adder circuits; evaluated root locus diagrams verifying resonant frequencies at 4.8 GHz.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ═══ AWARDS ═══ -->
+    <div class="section">
+        <div class="section-title">Awards & Achievements</div>
+        <ul class="compact-list">
+            <li><strong>1st Place</strong> — Sovaran Autonomous Robot, Tachyon Tech Festival 2024</li>
+            <li><strong>1st Place</strong> — Line-Following Robot, Tachyon Tech Festival 2024</li>
+            <li><strong>Round 2</strong> — Byte-to-Board Hardware Design, Tachyon 2024</li>
+            <li><strong>Round 2</strong> — Analog Mastery, Tirusava 2025</li>
+            <li><strong>100%</strong> — Class X Board Examination (State Board, 2021)</li>
+            <li><strong>Mentorship</strong> — Prof. Ramanujan, Advanced Hardware Integration</li>
+        </ul>
+    </div>
+
+    <!-- ═══ CERTIFICATIONS ═══ -->
+    <div class="section">
+        <div class="section-title">Certifications</div>
+        <ul class="compact-list">
+            <li>Texas Instruments BYTE Mentorship — Circuit Design</li>
+            <li>The Complete Web Development Bootcamp — Dr. Angela Yu</li>
+            <li>The Complete Full-Stack Web Development Bootcamp — Dr. Angela Yu</li>
+            <li>Deep Learning: Convolutional Neural Networks in Python — Lazy Programmer Inc.</li>
+            <li>Deep Learning: Recurrent Neural Networks in Python — Lazy Programmer Inc.</li>
+            <li>JavaScript Data Structures & Algorithms + LeetCode — Scott Barrett</li>
+        </ul>
+    </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archive of old portfolio versions
+_archive/
+
+# Data reference files (keep locally, not in deployed site)
+data/
+
+# Build output
+dist/
+.cache/
+
+# Environment
+.env
+.env.local
