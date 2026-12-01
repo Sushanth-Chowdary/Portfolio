@@ -584,6 +584,24 @@ body.dark .run-btn:hover {
     animation-delay: 2.6s;
 }
 
+.obj-stack {
+    top: -10px;
+    left: -14px;
+    animation-delay: 0.7s;
+}
+
+.obj-lora {
+    top: 44%;
+    left: -26px;
+    animation-delay: 1.9s;
+}
+
+.obj-vlsi {
+    top: 34%;
+    right: -24px;
+    animation-delay: 3.2s;
+}
+
 .cmd-dot {
     width: 7px;
     height: 7px;
