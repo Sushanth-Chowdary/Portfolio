@@ -165,4 +165,36 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    // ── 10. INVERTED-THEME MOUSE SPOTLIGHT LENS ──────────────
+    const themeLens = document.getElementById('theme-lens');
+    if (themeLens && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        let targetX = -200, targetY = -200;
+        let curX = -200, curY = -200;
+
+        document.addEventListener('mousemove', (e) => {
+            targetX = e.clientX;
+            targetY = e.clientY;
+            themeLens.classList.add('active');
+        });
+
+        document.addEventListener('mouseleave', () => {
+            themeLens.classList.remove('active');
+        });
+
+        const interactiveEls = document.querySelectorAll('a, button, .brutal-box, .skill-node');
+        interactiveEls.forEach(el => {
+            el.addEventListener('mouseenter', () => themeLens.classList.add('hovering'));
+            el.addEventListener('mouseleave', () => themeLens.classList.remove('hovering'));
+        });
+
+        function renderLens() {
+            curX += (targetX - curX) * 0.22;
+            curY += (targetY - curY) * 0.22;
+            themeLens.style.left = `${curX}px`;
+            themeLens.style.top = `${curY}px`;
+            requestAnimationFrame(renderLens);
+        }
+        renderLens();
+    }
+
 });
