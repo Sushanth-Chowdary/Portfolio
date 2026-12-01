@@ -76,45 +76,48 @@
         <section id="home" class="hero">
             <div class="container hero-grid">
                 <div class="hero-art">
-                    <div class="hero-graphic" aria-label="Animated Hardware and Software Engineering Graphic">
-                        <svg class="hero-svg" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <!-- Outer dashed orbit -->
-                            <circle class="orbit-outer" cx="210" cy="210" r="185" stroke="currentColor" stroke-width="1.5" stroke-dasharray="8 10" opacity="0.35"/>
-                            <!-- Middle accent orbit -->
-                            <circle class="orbit-mid" cx="210" cy="210" r="142" stroke="var(--primary)" stroke-width="2" stroke-dasharray="40 16 10 16" opacity="0.75"/>
-                            <!-- Inner solid ring -->
-                            <circle cx="210" cy="210" r="98" stroke="currentColor" stroke-width="2" opacity="0.2"/>
+                    <div class="hero-stage" id="heroStage">
+                        <!-- Main Neo-Brutalist Window Card -->
+                        <div class="hero-window brutal-box" data-depth="12">
+                            <div class="window-bar">
+                                <div class="window-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <span class="window-title">sushanth.config.js</span>
+                            </div>
+                            <div class="window-body">
+                                <div class="profile-mini">
+                                    <img src="assets/images/profile.jpg" alt="Sushanth Chowdary">
+                                    <div>
+                                        <strong>Sushanth Chowdary</strong>
+                                        <span class="status-pill"><span class="status-dot"></span> IIT Tirupati · EE '27</span>
+                                    </div>
+                                </div>
+                                <pre class="code-snippet"><code><span class="c-key">const</span> <span class="c-var">engineer</span> = {
+  <span class="c-prop">hardware</span>: [<span class="c-str">"KiCad PCB"</span>, <span class="c-str">"ESP32"</span>, <span class="c-str">"VLSI"</span>],
+  <span class="c-prop">software</span>: [<span class="c-str">"React"</span>, <span class="c-str">"Node"</span>, <span class="c-str">"Python"</span>],
+  <span class="c-prop">focus</span>: <span class="c-str">"Robotics &amp; Full-Stack"</span>
+};</code></pre>
+                            </div>
+                        </div>
 
-                            <!-- PCB Trace Lines -->
-                            <path class="pcb-trace" d="M210 25 V80 M210 340 V395 M25 210 H80 M340 210 H395" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
-                            <path class="pcb-trace" d="M80 80 L125 125 M340 80 L295 125 M80 340 L125 295 M340 340 L295 295" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
-
-                            <!-- Orbiting / Pulsing Nodes -->
-                            <circle class="pulse-node" cx="210" cy="25" r="7" fill="var(--primary)"/>
-                            <circle class="pulse-node delay-a" cx="395" cy="210" r="7" fill="currentColor"/>
-                            <circle class="pulse-node delay-b" cx="210" cy="395" r="7" fill="var(--primary)"/>
-                            <circle class="pulse-node delay-c" cx="25" cy="210" r="7" fill="currentColor"/>
-
-                            <circle cx="80" cy="80" r="5" fill="var(--bg)" stroke="var(--primary)" stroke-width="2.5"/>
-                            <circle cx="340" cy="80" r="5" fill="var(--bg)" stroke="var(--primary)" stroke-width="2.5"/>
-                            <circle cx="80" cy="340" r="5" fill="var(--bg)" stroke="var(--primary)" stroke-width="2.5"/>
-                            <circle cx="340" cy="340" r="5" fill="var(--bg)" stroke="var(--primary)" stroke-width="2.5"/>
-
-                            <!-- Center Chip / Code Core -->
-                            <rect x="136" y="136" width="148" height="148" rx="28" fill="var(--bg)" stroke="currentColor" stroke-width="3"/>
-                            <rect x="148" y="148" width="124" height="124" rx="20" fill="currentColor" opacity="0.06"/>
-
-                            <!-- Code Brackets & Signal Wave -->
-                            <path d="M182 192 L162 210 L182 228" stroke="var(--primary)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M238 192 L258 210 L238 228" stroke="var(--primary)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path class="signal-wave" d="M192 210 H201 L206 196 L214 224 L219 210 H228" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-
-                        <!-- Floating Tech Chips -->
-                        <span class="float-chip chip-1 brutal-card">PCB · KiCad</span>
-                        <span class="float-chip chip-2 brutal-card">React · Node</span>
-                        <span class="float-chip chip-3 brutal-card">ESP32 · LoRa</span>
-                        <span class="float-chip chip-4 brutal-card">AI · Python</span>
+                        <!-- Floating Objects -->
+                        <div class="float-obj obj-1 brutal-card" data-depth="24">
+                            <span class="obj-icon">🤖</span>
+                            <span>Mars Rover</span>
+                        </div>
+                        <div class="float-obj obj-2 brutal-card" data-depth="20">
+                            <span class="obj-icon">📡</span>
+                            <span>LoRa AQI</span>
+                        </div>
+                        <div class="float-obj obj-3 brutal-card" data-depth="28">
+                            <span class="obj-icon">⚡</span>
+                            <span>KiCad PCB</span>
+                        </div>
+                        <div class="float-obj obj-4 brutal-card" data-depth="18">
+                            <span class="obj-icon">⚛️</span>
+                            <span>Full-Stack</span>
+                        </div>
                     </div>
                 </div>
 

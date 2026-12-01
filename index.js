@@ -197,4 +197,24 @@ document.addEventListener('DOMContentLoaded', () => {
         renderLens();
     }
 
+    // ── 11. HERO STAGE MOUSE PARALLAX ────────────────────────
+    const heroStage = document.getElementById('heroStage');
+    if (heroStage && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        const depthItems = heroStage.querySelectorAll('[data-depth]');
+        heroStage.addEventListener('mousemove', (e) => {
+            const rect = heroStage.getBoundingClientRect();
+            const nx = (e.clientX - rect.left) / rect.width - 0.5;
+            const ny = (e.clientY - rect.top) / rect.height - 0.5;
+            depthItems.forEach(item => {
+                const depth = parseFloat(item.getAttribute('data-depth')) || 12;
+                item.style.transform = `translate(${nx * depth}px, ${ny * depth}px)`;
+            });
+        });
+        heroStage.addEventListener('mouseleave', () => {
+            depthItems.forEach(item => {
+                item.style.transform = '';
+            });
+        });
+    }
+
 });
