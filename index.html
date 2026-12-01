@@ -12,6 +12,9 @@
 </head>
 <body>
 
+    <!-- ═══════════════════════ SCROLL PROGRESS ═══════════════════════ -->
+    <div id="scroll-progress"></div>
+
     <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
     <header class="navbar" id="navbar">
         <button class="hamburger" id="hamburger" aria-label="Toggle menu">
@@ -262,10 +265,17 @@
                 </div>
 
                 <div class="projects-showcase">
-                    <!-- Featured Project 1 -->
+                    <!-- Featured Project 1: Mars Rover -->
                     <article class="featured-project brutal-box" data-category="hardware">
-                        <div class="featured-img">
-                            <img src="assets/images/project-rover.jpg" alt="Autonomous Mars Rover Prototype" loading="lazy">
+                        <div class="featured-media">
+                            <div class="featured-img">
+                                <img id="roverMainImg" src="assets/images/project-rover.jpg" alt="Autonomous Mars Rover Prototype" loading="lazy">
+                            </div>
+                            <div class="media-thumbs" role="group" aria-label="Mars Rover gallery">
+                                <button type="button" class="thumb-btn active" data-img="assets/images/project-rover.jpg" data-alt="Autonomous Mars Rover Prototype">Rover</button>
+                                <button type="button" class="thumb-btn" data-img="assets/images/project-mars-design.png" data-alt="Mars Rover System Wiring Diagram">Wiring</button>
+                                <button type="button" class="thumb-btn" data-img="assets/images/project-mars-pcb.png" data-alt="Mars Rover KiCad PCB Schematic">PCB</button>
+                            </div>
                         </div>
                         <div class="featured-body">
                             <span class="project-kind">Featured Hardware Project</span>
@@ -274,10 +284,16 @@
                             <div class="tech-pills">
                                 <span>KiCad</span><span>Jetson Orin</span><span>Arduino Mega</span><span>C++</span><span>Python</span>
                             </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sushanth-Chowdary/Pcb-Design_Mars_Rover" target="_blank" class="proj-gh" aria-label="Mars Rover GitHub">
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                </a>
+                                <a href="https://github.com/Sushanth-Chowdary/Pcb-Design_Mars_Rover" target="_blank" class="proj-btn">View Repo ↗</a>
+                            </div>
                         </div>
                     </article>
 
-                    <!-- Featured Project 2 -->
+                    <!-- Featured Project 2: AQI Monitoring -->
                     <article class="featured-project brutal-box" data-category="hardware">
                         <div class="featured-img">
                             <img src="assets/images/project-aqi.jpg" alt="Real-Time AQI Monitoring System" loading="lazy">
@@ -285,48 +301,121 @@
                         <div class="featured-body">
                             <span class="project-kind">Featured IoT / Embedded Project</span>
                             <h3>Real-Time AQI Monitoring System</h3>
-                            <p>Custom KiCad PCBs interfacing MPM10-AD Laser PM and MiCS-6814 air quality sensors to distinguish PM1 and PM2.5 levels. Real-time DAQ pipeline transmits metrics over LoRa to an ESP32 and cloud database (Firebase/MQTT) for live mobile visualization.</p>
+                            <p>Dual-ESP32 system over a 433 MHz SX1278 LoRa network tracking CO, NH3, NO2 (MICS-6814), PM2.5 (GP2Y1010AU0F), temperature/pressure (BMP280), and GPS (NEO-6M). Syncs live to Firebase Realtime Database for a companion Flutter mobile app.</p>
                             <div class="tech-pills">
-                                <span>KiCad</span><span>LoRa</span><span>ESP32</span><span>MQTT</span><span>Firebase</span>
+                                <span>ESP32</span><span>433MHz LoRa</span><span>KiCad</span><span>Firebase</span><span>Flutter</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sushanth-Chowdary/Aqi-Monitoring-System" target="_blank" class="proj-gh" aria-label="AQI Monitoring GitHub">
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                </a>
+                                <a href="https://github.com/Sushanth-Chowdary/Aqi-Monitoring-System" target="_blank" class="proj-btn">View Repo ↗</a>
+                                <a href="assets/docs/aqi-final-report.pdf" target="_blank" class="proj-btn outline">Report PDF ↗</a>
                             </div>
                         </div>
                     </article>
 
                     <!-- Grid Projects -->
                     <div class="projects-two-col">
+                        <article class="small-project brutal-box" data-category="ai">
+                            <div>
+                                <span class="project-kind">Computer Vision / AI</span>
+                                <h3>Automated Attendance System</h3>
+                                <p>Face-recognition attendance pipeline that detects and identifies faces from camera feeds and logs attendance records automatically.</p>
+                                <div class="tech-pills">
+                                    <span>Python</span><span>OpenCV</span><span>Face Recognition</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sushanth-Chowdary/Automated_Attendence" target="_blank" class="proj-gh" aria-label="Automated Attendance GitHub">
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                </a>
+                                <a href="https://github.com/Sushanth-Chowdary/Automated_Attendence" target="_blank" class="proj-btn">View Repo ↗</a>
+                            </div>
+                        </article>
+
                         <article class="small-project brutal-box" data-category="software">
-                            <span class="project-kind">Full-Stack Web</span>
-                            <h3>Task Management Web App</h3>
-                            <p>React.js (Hooks) + Node.js + Express.js task manager backed by PostgreSQL with JWT authentication, MVC architecture, and GitHub Pages deployment.</p>
-                            <div class="tech-pills">
-                                <span>React.js</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>JWT</span>
+                            <div>
+                                <span class="project-kind">Desktop Application</span>
+                                <h3>GUI Automated Attendance System</h3>
+                                <p>Interactive desktop GUI built around the automated attendance engine for effortless student registration, live recognition, and CSV/Excel export.</p>
+                                <div class="tech-pills">
+                                    <span>Python</span><span>GUI</span><span>OpenCV</span><span>CSV</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sushanth-Chowdary/GUI-Automated-Attendeace-System" target="_blank" class="proj-gh" aria-label="GUI Attendance GitHub">
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                </a>
+                                <a href="https://github.com/Sushanth-Chowdary/GUI-Automated-Attendeace-System" target="_blank" class="proj-btn">View Repo ↗</a>
+                            </div>
+                        </article>
+
+                        <article class="small-project brutal-box" data-category="hardware">
+                            <div>
+                                <span class="project-kind">RF &amp; Electromagnetics</span>
+                                <h3>Coax-Fed 1.5 GHz Patch Antenna</h3>
+                                <p>Designed and simulated a coaxial-fed rectangular microstrip patch antenna tuned to 1.5 GHz in Ansys HFSS, optimizing S11 return loss, VSWR, and radiation patterns.</p>
+                                <div class="tech-pills">
+                                    <span>Ansys HFSS</span><span>RF Design</span><span>1.5 GHz</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sushanth-Chowdary/Coax-feed-for-1.5GHz-Antenna" target="_blank" class="proj-gh" aria-label="1.5GHz Antenna GitHub">
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                </a>
+                                <a href="https://github.com/Sushanth-Chowdary/Coax-feed-for-1.5GHz-Antenna" target="_blank" class="proj-btn">View Repo ↗</a>
+                                <a href="assets/docs/antenna-term-report.pdf" target="_blank" class="proj-btn outline">Report PDF ↗</a>
+                            </div>
+                        </article>
+
+                        <article class="small-project brutal-box" data-category="hardware">
+                            <div>
+                                <span class="project-kind">Sustainable Energy</span>
+                                <h3>Energy-Harvesting Floor Tile</h3>
+                                <p>Piezoelectric &amp; electromagnetic generator converting mechanical footsteps into AC→DC electrical energy stored in a supercapacitor bank.</p>
+                                <div class="tech-pills">
+                                    <span>Piezoelectric</span><span>Power Electronics</span><span>LTspice</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sushanth-Chowdary/Energy-Harvesting-Tile" target="_blank" class="proj-gh" aria-label="Energy Harvesting Tile GitHub">
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                </a>
+                                <a href="https://github.com/Sushanth-Chowdary/Energy-Harvesting-Tile" target="_blank" class="proj-btn">View Repo ↗</a>
+                                <a href="assets/docs/energy-harvesting-report.pdf" target="_blank" class="proj-btn outline">Report PDF ↗</a>
+                            </div>
+                        </article>
+
+                        <article class="small-project brutal-box" data-category="software">
+                            <div>
+                                <span class="project-kind">Full-Stack Web</span>
+                                <h3>Task Management Web App</h3>
+                                <p>React.js (Hooks) + Node.js + Express.js task manager backed by PostgreSQL with JWT authentication, MVC architecture, and GitHub Pages deployment.</p>
+                                <div class="tech-pills">
+                                    <span>React.js</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>JWT</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sushanth-Chowdary" target="_blank" class="proj-gh" aria-label="GitHub Profile">
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                </a>
                             </div>
                         </article>
 
                         <article class="small-project brutal-box" data-category="ai">
-                            <span class="project-kind">Quantitative / AI</span>
-                            <h3>Algorithmic Trading &amp; Data Pipeline</h3>
-                            <p>Modular Python backtesting engine using Pandas &amp; NumPy with layered architecture separating data ingestion, strategy execution, and logging.</p>
-                            <div class="tech-pills">
-                                <span>Python</span><span>Pandas</span><span>NumPy</span><span>Unit Testing</span>
+                            <div>
+                                <span class="project-kind">Quantitative / AI</span>
+                                <h3>Algorithmic Trading &amp; Data Pipeline</h3>
+                                <p>Modular Python backtesting engine using Pandas &amp; NumPy with layered architecture separating data ingestion, strategy execution, and logging.</p>
+                                <div class="tech-pills">
+                                    <span>Python</span><span>Pandas</span><span>NumPy</span><span>Unit Testing</span>
+                                </div>
                             </div>
-                        </article>
-
-                        <article class="small-project brutal-box" data-category="hardware">
-                            <span class="project-kind">RF &amp; VLSI</span>
-                            <h3>RF Antenna &amp; 45nm CMOS Design</h3>
-                            <p>1.5 GHz rectangular patch antenna simulated in Ansys HFSS. 45nm CMOS logic characterization, SRAM cells, full-adders, and 4.8 GHz root locus analysis.</p>
-                            <div class="tech-pills">
-                                <span>Ansys HFSS</span><span>Vivado</span><span>Verilog</span><span>LTspice</span>
-                            </div>
-                        </article>
-
-                        <article class="small-project brutal-box" data-category="hardware">
-                            <span class="project-kind">Sustainable Energy</span>
-                            <h3>Energy-Harvesting Tile &amp; Wristband</h3>
-                            <p>Piezoelectric + electromagnetic floor tile (AC→DC supercapacitor storage) and Texas Instruments Distraction Monitoring Wristband.</p>
-                            <div class="tech-pills">
-                                <span>Circuit Design</span><span>KiCad</span><span>LTspice</span><span>Embedded C</span>
+                            <div class="project-links">
+                                <a href="https://github.com/Sushanth-Chowdary" target="_blank" class="proj-gh" aria-label="GitHub Profile">
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                </a>
                             </div>
                         </article>
                     </div>
@@ -431,6 +520,8 @@
             <a href="mailto:pulivarthisushanthchowdary@gmail.com" class="say-hello">Say Hello</a>
         </div>
     </footer>
+
+    <button id="back-to-top" aria-label="Back to top" title="Back to top">↑</button>
 
     <script src="index.js"></script>
 </body>

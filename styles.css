@@ -776,6 +776,101 @@ body.dark .skill-node:hover {
     border-radius: 999px;
 }
 
+/* Mars Rover Gallery Switcher */
+.featured-media {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.media-thumbs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.thumb-btn {
+    font-family: var(--font);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 5px 14px;
+    border-radius: 999px;
+    border: 1.5px solid var(--ink);
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+.thumb-btn:hover,
+.thumb-btn.active {
+    background: var(--ink);
+    color: var(--bg);
+}
+
+/* Project GitHub & Report Links */
+.project-links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.proj-gh {
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.proj-gh svg {
+    width: 28px;
+    height: 28px;
+}
+
+.proj-gh:hover {
+    transform: translateY(-2px) scale(1.08);
+    color: var(--primary);
+}
+
+.proj-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: var(--ink);
+    color: var(--bg);
+    padding: 7px 16px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: 2px solid var(--ink);
+    transition: all var(--transition);
+}
+
+.proj-btn:hover {
+    background: var(--bg);
+    color: var(--ink);
+}
+
+.proj-btn.outline {
+    background: transparent;
+    color: var(--ink);
+}
+
+.proj-btn.outline:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+}
+
+body.dark .proj-btn.outline:hover {
+    color: #1b1b1b;
+}
+
 .projects-two-col {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -923,6 +1018,55 @@ body.dark .skill-node:hover {
     text-underline-offset: 4px;
 }
 
+/* ── SCROLL PROGRESS & BACK TO TOP ───────────────────────── */
+#scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    width: 0;
+    background: var(--primary);
+    z-index: 200;
+    transition: width 0.08s linear;
+}
+
+#back-to-top {
+    position: fixed;
+    right: 28px;
+    bottom: 28px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--bg);
+    color: var(--ink);
+    border: 2px solid var(--ink);
+    box-shadow: 4px 4px 0 var(--ink);
+    font-size: 1.15rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 90;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(12px);
+    transition: all var(--transition);
+}
+
+#back-to-top.visible {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+#back-to-top:hover {
+    background: var(--ink);
+    color: var(--bg);
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 var(--primary);
+}
+
 /* ══════════════════════════════════════════════════════════════
    RESPONSIVE
    ══════════════════════════════════════════════════════════════ */
@@ -945,20 +1089,43 @@ body.dark .skill-node:hover {
 }
 
 @media (max-width: 768px) {
+    .navbar { padding: 16px 20px; }
+    .nav-logo { width: 48px; height: 48px; font-size: 1.15rem; }
+    .container { padding: 0 20px; }
+    .section { padding: 64px 0; }
+    .big-title { margin-bottom: 40px; letter-spacing: -1px; }
     .nav-links, .nav-actions .social-icon { display: none; }
     .hamburger { display: flex; }
-    .hero-grid { grid-template-columns: 1fr; text-align: center; }
+    .hero { min-height: auto; padding: 24px 0 48px; }
+    .hero-grid { grid-template-columns: 1fr; text-align: center; gap: 28px; }
+    .hero-img { max-width: 320px; }
     .hero-desc { margin: 0 auto 24px; }
-    .hero-buttons { justify-content: center; }
+    .hero-buttons { justify-content: center; flex-wrap: wrap; }
     .hire-me-wrap {
         position: static;
-        margin: 32px auto 0;
+        margin: 28px auto 0;
     }
     .hero-lightbulb { display: none; }
-    .about-layout { grid-template-columns: 1fr; }
-    .projects-two-col { grid-template-columns: 1fr; }
-    .awards-grid { grid-template-columns: 1fr; }
+    .about-layout { grid-template-columns: 1fr; gap: 36px; }
+    .about-photo-card { max-width: 340px; margin: 0 auto; }
+    .brutal-box { box-shadow: 6px 6px 0 var(--ink); border-radius: 18px; }
+    .brutal-box:hover { box-shadow: 8px 8px 0 var(--ink); }
+    .featured-project { padding: 20px; gap: 20px; }
+    .featured-img img { height: 220px; }
+    .small-project { padding: 22px; }
+    .projects-two-col { grid-template-columns: 1fr; gap: 24px; }
+    .awards-grid { grid-template-columns: 1fr; gap: 24px; }
+    .certs-list { padding: 22px; }
     .certs-list ul { grid-template-columns: 1fr; }
-    .contact-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; gap: 18px; }
+    .timeline-wrap { padding-left: 38px; }
+    .timeline-ring { left: -33px; width: 20px; height: 20px; }
     .footer-inner { flex-direction: column; text-align: center; }
+    #back-to-top { right: 16px; bottom: 16px; width: 40px; height: 40px; }
+}
+
+@media (max-width: 480px) {
+    .hero-heading { font-size: 2rem; letter-spacing: -0.8px; }
+    .featured-body h3, .small-project h3 { font-size: 1.3rem; }
+    .about-metrics { flex-direction: column; gap: 20px; }
 }

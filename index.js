@@ -130,4 +130,39 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    // ── 8. MARS ROVER GALLERY THUMBNAIL SWITCHER ─────────────
+    const roverMainImg = document.getElementById('roverMainImg');
+    const thumbBtns = document.querySelectorAll('.thumb-btn');
+    if (roverMainImg && thumbBtns.length) {
+        thumbBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                thumbBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                roverMainImg.src = btn.getAttribute('data-img');
+                roverMainImg.alt = btn.getAttribute('data-alt');
+            });
+        });
+    }
+
+    // ── 9. SCROLL PROGRESS BAR & BACK TO TOP ─────────────────
+    const scrollProgress = document.getElementById('scroll-progress');
+    const backToTop = document.getElementById('back-to-top');
+
+    window.addEventListener('scroll', () => {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        if (scrollProgress && docHeight > 0) {
+            scrollProgress.style.width = `${(scrollTop / docHeight) * 100}%`;
+        }
+        if (backToTop) {
+            backToTop.classList.toggle('visible', scrollTop > 400);
+        }
+    });
+
+    if (backToTop) {
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    }
+
 });
