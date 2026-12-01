@@ -217,4 +217,21 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    // ── 12. INTERACTIVE RUN BUTTON IN HERO WINDOW ────────────
+    const runConfigBtn = document.getElementById('runConfigBtn');
+    const termText = document.getElementById('termText');
+    if (runConfigBtn && termText) {
+        const logs = [
+            'Mars Rover dual-PCB: OK (22.2V)',
+            'LoRa AQI node: streaming 433MHz',
+            'Full-Stack & AI pipelines: online',
+            'node sushanth.config.js'
+        ];
+        let logIdx = 0;
+        runConfigBtn.addEventListener('click', () => {
+            termText.textContent = logs[logIdx];
+            logIdx = (logIdx + 1) % logs.length;
+        });
+    }
+
 });

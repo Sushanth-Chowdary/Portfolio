@@ -77,13 +77,17 @@
             <div class="container hero-grid">
                 <div class="hero-art">
                     <div class="hero-stage" id="heroStage">
-                        <!-- Main Neo-Brutalist Window Card -->
-                        <div class="hero-window brutal-box" data-depth="12">
+                        <!-- Main Interactive Neo-Brutalist Window -->
+                        <div class="hero-window brutal-box" data-depth="10">
                             <div class="window-bar">
                                 <div class="window-dots">
                                     <span></span><span></span><span></span>
                                 </div>
                                 <span class="window-title">sushanth.config.js</span>
+                                <button type="button" class="run-btn" id="runConfigBtn" title="Run config">
+                                    <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                                    Run
+                                </button>
                             </div>
                             <div class="window-body">
                                 <div class="profile-mini">
@@ -98,25 +102,30 @@
   <span class="c-prop">software</span>: [<span class="c-str">"React"</span>, <span class="c-str">"Node"</span>, <span class="c-str">"Python"</span>],
   <span class="c-prop">focus</span>: <span class="c-str">"Robotics &amp; Full-Stack"</span>
 };</code></pre>
+                                <div class="terminal-output" id="terminalOutput" aria-live="polite">
+                                    <span class="term-prompt">$</span> <span id="termText">node sushanth.config.js</span>
+                                </div>
                             </div>
                         </div>
 
-                        <!-- Floating Objects -->
-                        <div class="float-obj obj-1 brutal-card" data-depth="24">
-                            <span class="obj-icon">🤖</span>
-                            <span>Mars Rover</span>
+                        <!-- Clean Non-Emoji Floating Engineering Accents -->
+                        <div class="float-obj obj-wave brutal-card" data-depth="22" aria-hidden="true">
+                            <svg width="76" height="24" viewBox="0 0 76 24" fill="none">
+                                <path class="wave-path" d="M2 12 Q 11 2, 20 12 T 38 12 T 56 12 T 74 12" stroke="var(--primary)" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                            <span class="obj-tag">1.5 GHz RF</span>
                         </div>
-                        <div class="float-obj obj-2 brutal-card" data-depth="20">
-                            <span class="obj-icon">📡</span>
-                            <span>LoRa AQI</span>
+
+                        <div class="float-obj obj-chip brutal-card" data-depth="26" aria-hidden="true">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/>
+                            </svg>
+                            <span>Dual-PCB · 22.2V</span>
                         </div>
-                        <div class="float-obj obj-3 brutal-card" data-depth="28">
-                            <span class="obj-icon">⚡</span>
-                            <span>KiCad PCB</span>
-                        </div>
-                        <div class="float-obj obj-4 brutal-card" data-depth="18">
-                            <span class="obj-icon">⚛️</span>
-                            <span>Full-Stack</span>
+
+                        <div class="float-obj obj-cmd brutal-card" data-depth="18" aria-hidden="true">
+                            <span class="cmd-dot"></span>
+                            <span>git push origin main</span>
                         </div>
                     </div>
                 </div>
