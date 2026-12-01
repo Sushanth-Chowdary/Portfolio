@@ -395,8 +395,8 @@ body.dark .mobile-modal {
 .hero-stage {
     position: relative;
     width: 100%;
-    max-width: 470px;
-    padding: 34px 20px;
+    max-width: 490px;
+    padding: 54px 12px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -564,42 +564,28 @@ body.dark .run-btn:hover {
     z-index: 2;
 }
 
-.obj-wave {
-    top: -4px;
-    right: -10px;
+.obj-stack {
+    top: 2px;
+    left: 4px;
     animation-delay: 0s;
 }
 
+.obj-wave {
+    top: 0px;
+    right: 4px;
+    animation-delay: 0.9s;
+}
+
 .obj-chip {
-    bottom: -6px;
-    left: -10px;
-    animation-delay: 1.4s;
-}
-
-.obj-cmd {
-    bottom: 22px;
-    right: -18px;
-    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    font-size: 0.72rem;
-    animation-delay: 2.6s;
-}
-
-.obj-stack {
-    top: -10px;
-    left: -14px;
-    animation-delay: 0.7s;
+    bottom: 2px;
+    left: 4px;
+    animation-delay: 1.8s;
 }
 
 .obj-lora {
-    top: 44%;
-    left: -26px;
-    animation-delay: 1.9s;
-}
-
-.obj-vlsi {
-    top: 34%;
-    right: -24px;
-    animation-delay: 3.2s;
+    bottom: 2px;
+    right: 4px;
+    animation-delay: 2.7s;
 }
 
 .cmd-dot {
